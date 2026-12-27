@@ -1,0 +1,36 @@
+name: Publicar souce EVOLUXX
+on:
+  workflow_dispatch:
+    inputs:
+      source_url:
+        description: URL temporaria do arquivo
+        required: true
+        type: string
+      sha256:
+        description: SHA-256 esperado
+        required: true
+        type: string
+permissions:
+  contents: write
+jobs:
+  publicar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    steps:
+      - name: Baixar e verificar
+        env:
+          SOURCE_URL: ${{ inputs.source_url }}
+          EXPECTED_SHA256: ${{ inputs.sha256 }}
+        shell: bash
+        run: |
+          set -euo pipefail
+          curl --fail --location --show-error --retry 5 --retry-delay 5 --output "$RUNNER_TEMP/souceEVOLUXX.zip" "$SOURCE_URL"
+          test "$(stat -c %s "$RUNNER_TEMP/souceEVOLUXX.zip")" = 1991706527
+          echo "$EXPECTED_SHA256  $RUNNER_TEMP/souceEVOLUXX.zip" | sha256sum --check
+      - name: Publicar release nova
+        env:
+          GH_TOKEN: ${{ github.token }}
+        shell: bash
+        run: |
+          set -euo pipefail
+          gh release create souce-evoluxx-v1 "$RUNNER_TEMP/souceEVOLUXX.zip" --repo "$GITHUB_REPOSITORY" --title "Source EVOLUXX" --notes "Arquivo souceEVOLUXX.zip." --latest=false
