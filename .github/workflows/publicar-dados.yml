@@ -1,0 +1,26 @@
+name: Publicar dados Dravon RP
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  publicar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - name: Baixar e verificar os dados
+        shell: bash
+        run: |
+          set -euo pipefail
+          curl --fail --location --show-error --retry 5 --retry-delay 5 --output "$RUNNER_TEMP/angra-classico.zip" "https://github.com/angraonlinerp/angracity/releases/download/Assests/angra-classico.zip"
+          echo "7e6d466b4b1359e5f1756ddd591daae481569c3b3b640a1d6ea71ed5cf086dd8  $RUNNER_TEMP/angra-classico.zip" | sha256sum --check
+      - name: Publicar release
+        env:
+          GH_TOKEN: ${{ github.token }}
+        shell: bash
+        run: |
+          set -euo pipefail
+          gh release create dravon-data-v1 "$RUNNER_TEMP/angra-classico.zip" --repo "$GITHUB_REPOSITORY" --title "Dravon RP - Dados clássicos" --notes "Pacote de dados clássico para o launcher Dravon RP."
