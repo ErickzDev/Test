@@ -1,7 +1,20 @@
 {
   "formato": 1,
   "jogo": "Dravon",
-  "apk": null,
+  "apk": {
+    "version_code": 227,
+    "version_name": "3.33",
+    "url": "https://github.com/ErickzDev/Test/releases/download/dravon-data-v2.66-fix/dravon-classico-v2.66-auto-signed.apk",
+    "sha256": "625fcbd98f2f68f3e4dd3fe197e5cb6c86a61548b1b5d7dd03802d3ee10ce6b1",
+    "tamanho": 94986295,
+    "titulo": "Atualização v2.66 disponível",
+    "descricao": "Corrige o fechamento na tela de carregamento e adiciona a nova skin 292 (Dravon).",
+    "novidades": [
+      "Correção do crash ao entrar no jogo (arquivos .img em VER2)",
+      "Nova skin 292 com camisa Dravon City e calça preta",
+      "Cache atualizado automaticamente"
+    ]
+  },
   "desativado": false,
   "mensagem_desativado": "O aplicativo está desativado no momento. Consulte o Discord do Dravon para mais informações."
 }
