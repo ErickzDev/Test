@@ -1,0 +1,15 @@
+{
+  "formato": 3,
+  "versao": "2.65",
+  "criptografia": "AES-256",
+  "arquivos": [
+    {
+      "nome": "angra-classico.zip",
+      "tamanho": 1289233980,
+      "sha256": "881fdedc1c8fd7ee5c57edd3b260ae12ffa6b4ec2caf779f2bb9999500d17554",
+      "tamanho_extraido": 2323418171,
+      "zip": true,
+      "url": "https://github.com/ErickzDev/Test/releases/download/dravon-data-v2.65-fix/angra-classico-v2.65-fix.zip"
+    }
+  ]
+}
