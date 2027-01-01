@@ -8,7 +8,7 @@
         {
           "id": "2",
           "nome": "Dravon RP #1",
-          "host": "stl-game-01.centnodes.net",
+          "host": "217.77.8.6",
           "porta": 40000,
           "online": true,
           "mensagem": "O servidor encontra-se indisponível no momento. Consulte o Discord para informações sobre a manutenção."
