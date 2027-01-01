@@ -2,17 +2,18 @@
   "formato": 1,
   "jogo": "Dravon",
   "apk": {
-    "version_code": 236,
-    "version_name": "3.42",
-    "url": "https://github.com/ErickzDev/Test/releases/download/dravon-apk-v2.66.8/dravon-classico-v2.66.8-signed.apk",
-    "sha256": "9dddb29e81cbfbde78178862202eea430ac99b0bb8073801d5cbb768fac1fe20",
-    "tamanho": 96176603,
-    "titulo": "Atualização v2.66.8 disponível",
-    "descricao": "Resolução 100%, patch gráfico Timecyc Cold V2 e correções mantidas.",
+    "version_code": 237,
+    "version_name": "3.43",
+    "url": "https://github.com/ErickzDev/Test/releases/download/dravon-apk-v2.66.9/dravon-classico-v2.66.9-signed.apk",
+    "sha256": "81fcbf401bec48a93338b7307c3f2475d1fa27914f97bf0f2e73f3462be47f01",
+    "tamanho": 96180699,
+    "titulo": "Atualização v2.66.9 disponível",
+    "descricao": "Corrige o re-download repetido de patches delta e preserva todas as melhorias anteriores.",
     "novidades": [
-      "Resolução interna de renderização em 100%",
-      "Gráfico Timecyc Cold V2 aplicado via patch delta",
-      "Minimapa seguro, VoIP e hotbar oculta preservados"
+      "Patches delta agora são baixados e aplicados apenas uma vez",
+      "Detecção automática de patches já instalados na v2.66.8",
+      "Gravação síncrona do estado de atualização aplicada",
+      "Resolução 100%, minimapa seguro, VoIP e hotbar oculta preservados"
     ]
   },
   "desativado": false,
