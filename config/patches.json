@@ -386,6 +386,51 @@
           "sha256_txt_final": "71d88dee529a87e5d96f9ea43a5d74720de71e44131f762ad506e67fe17a83f7"
         }
       ]
+    },
+    {
+      "id": "dravon-cimento",
+      "versao": "2.66.8",
+      "descricao": "Saco de cimento Dravon 50 kg (angra_cimento50 -> dravoncimento50) e substituicao do objeto do emprego da obra (ID 1219 palette.dff na escala real 0.15x)",
+      "url": "https://github.com/ErickzDev/Test/releases/download/dravon-patch-dravon-cimento/patch-dravon-cimento.zip",
+      "tamanho": 113561,
+      "sha256": "400bc9eb88eb0a2f89dedd778b348d933b2abee9eadbaf418b96b52ac457df19",
+      "operacoes": [
+        {
+          "tipo": "img_replace_append",
+          "arquivo": "texdb/samp.img",
+          "entrada": "angra_cement67.dff",
+          "origem": "samp_angra_cement67.dff",
+          "sha256_final": "b015a555714b3da1adae6f6bbf1e83cf4e9323c0c2a59e4c0689501506da6d98",
+          "tamanho_final": 538859520
+        },
+        {
+          "tipo": "img_replace_append",
+          "arquivo": "texdb/gta3.img",
+          "entrada": "palette.dff",
+          "origem": "gta3_palette.dff",
+          "sha256_final": "3663fee3c7419e713563e77c10137175cbef433dac2c9765994eba852c2085f2",
+          "tamanho_final": 801165312
+        },
+        {
+          "tipo": "texdb_append",
+          "dat": "texdb/txd/txd.etc.dat",
+          "toc": "texdb/txd/txd.etc.toc",
+          "tmb": "texdb/txd/txd.etc.tmb",
+          "txt": "texdb/txd/txd.txt",
+          "dat_offset_base": 573599476,
+          "toc_count_base": 8451,
+          "dat_append": "txd.etc.dat.append",
+          "tmb_append": "txd.etc.tmb.append",
+          "txt_append": "txd.txt.append",
+          "tamanhos_entradas": [
+            87410
+          ],
+          "sha256_dat_final": "9d214d901ef6a10663ebac0b59576fe906debfb8b656ca2299a1c196ff6b148d",
+          "sha256_toc_final": "aa595a80edeea1d21a865926d0bdc8ede685e5801747345693721346a3e13bc6",
+          "sha256_tmb_final": "0831a5d97493b1ced56b4680f5f9f663ce8d0b5122463b00bf7e18ea0472aad0",
+          "sha256_txt_final": "e6f37db041cd040e131f33f9a086f2622bed137ee67b705cbc793d258778ad0d"
+        }
+      ]
     }
   ]
 }
