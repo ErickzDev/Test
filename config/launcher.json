@@ -2,17 +2,17 @@
   "formato": 1,
   "jogo": "Dravon",
   "apk": {
-    "version_code": 235,
-    "version_name": "3.41",
-    "url": "https://github.com/ErickzDev/Test/releases/download/dravon-apk-v2.66.7/dravon-classico-v2.66.7-signed.apk",
-    "sha256": "ea53fba3225a559acc67b2f9a29ab648dbd0a43462bbb38b404c27f854b19230",
+    "version_code": 236,
+    "version_name": "3.42",
+    "url": "https://github.com/ErickzDev/Test/releases/download/dravon-apk-v2.66.8/dravon-classico-v2.66.8-signed.apk",
+    "sha256": "9dddb29e81cbfbde78178862202eea430ac99b0bb8073801d5cbb768fac1fe20",
     "tamanho": 96176603,
-    "titulo": "Atualização v2.66.7 disponível",
-    "descricao": "Corrige o travamento ao tocar no minimapa restaurando o fluxo seguro nativo. Mantém hotbar oculta, VoIP e patch incremental.",
+    "titulo": "Atualização v2.66.8 disponível",
+    "descricao": "Resolução 100%, patch gráfico Timecyc Cold V2 e correções mantidas.",
     "novidades": [
-      "Corrige travamento ao tocar no minimapa (remove pauseEvent na UI thread)",
-      "Minimapa volta a usar abertura segura nativa pela thread do jogo",
-      "Preserva VoIP, hotbar oculta e atualização incremental (delta)"
+      "Resolução interna de renderização em 100%",
+      "Gráfico Timecyc Cold V2 aplicado via patch delta",
+      "Minimapa seguro, VoIP e hotbar oculta preservados"
     ]
   },
   "desativado": false,
