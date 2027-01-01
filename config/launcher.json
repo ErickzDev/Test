@@ -2,18 +2,17 @@
   "formato": 1,
   "jogo": "Dravon",
   "apk": {
-    "version_code": 237,
-    "version_name": "3.43",
-    "url": "https://github.com/ErickzDev/Test/releases/download/dravon-apk-v2.66.9/dravon-classico-v2.66.9-signed.apk",
-    "sha256": "81fcbf401bec48a93338b7307c3f2475d1fa27914f97bf0f2e73f3462be47f01",
-    "tamanho": 96180699,
-    "titulo": "Atualização v2.66.9 disponível",
-    "descricao": "Corrige o re-download repetido de patches delta e preserva todas as melhorias anteriores.",
+    "version_code": 238,
+    "version_name": "3.44",
+    "url": "https://github.com/ErickzDev/Test/releases/download/dravon-apk-v2.66.10/dravon-classico-v2.66.10-signed.apk",
+    "sha256": "412f1e02a549b377944a8362a4265af17a2f6ad39c848032e93ce9002670ecdd",
+    "tamanho": 96188891,
+    "titulo": "Atualização v2.66.10 disponível",
+    "descricao": "Atualização de teste para sincronizar o índice de integridade e adicionar presença Discord.",
     "novidades": [
-      "Patches delta agora são baixados e aplicados apenas uma vez",
-      "Detecção automática de patches já instalados na v2.66.8",
-      "Gravação síncrona do estado de atualização aplicada",
-      "Resolução 100%, minimapa seguro, VoIP e hotbar oculta preservados"
+      "Sincronização do índice de integridade após verificação dos hashes oficiais",
+      "Presença Discord DRAVON CITY (requer Discord instalado e conectado)",
+      "Patches delta, minimapa seguro, resolução 100%, VoIP e hotbar oculta preservados"
     ]
   },
   "desativado": false,
