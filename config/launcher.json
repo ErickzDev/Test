@@ -2,17 +2,17 @@
   "formato": 1,
   "jogo": "Dravon",
   "apk": {
-    "version_code": 227,
-    "version_name": "3.33",
-    "url": "https://github.com/ErickzDev/Test/releases/download/dravon-data-v2.66-fix/dravon-classico-v2.66-auto-signed.apk",
-    "sha256": "625fcbd98f2f68f3e4dd3fe197e5cb6c86a61548b1b5d7dd03802d3ee10ce6b1",
-    "tamanho": 94986295,
-    "titulo": "Atualização v2.66 disponível",
-    "descricao": "Corrige o fechamento na tela de carregamento e adiciona a nova skin 292 (Dravon).",
+    "version_code": 234,
+    "version_name": "3.40",
+    "url": "https://github.com/ErickzDev/Test/releases/download/dravon-apk-v2.66.6/dravon-classico-v2.66.6-signed.apk",
+    "sha256": "64494716097355070377c18176249ffef8e2727428061f91387921578bf8d5b3",
+    "tamanho": 96176603,
+    "titulo": "Atualização v2.66.6 disponível",
+    "descricao": "Oculta o inventário rápido, abre o menu de pausa completo do GTA SA pelo minimapa e corrige a verificação de versão do atualizador.",
     "novidades": [
-      "Correção do crash ao entrar no jogo (arquivos .img em VER2)",
-      "Nova skin 292 com camisa Dravon City e calça preta",
-      "Cache atualizado automaticamente"
+      "Minimapa abre o menu de pausa completo do GTA SA (configurações e mapa)",
+      "Hotbar/inventário rápido oculto na tela (comando /inv preservado)",
+      "Atualizador automático corrigido (mantém VoIP e patch incremental)"
     ]
   },
   "desativado": false,
