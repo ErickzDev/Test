@@ -2,18 +2,18 @@
   "formato": 1,
   "jogo": "Dravon",
   "apk": {
-    "version_code": 240,
-    "version_name": "3.46",
-    "url": "https://github.com/ErickzDev/Test/releases/download/dravon-apk-v2.66.12/dravon-classico-v2.66.12-signed.apk",
-    "sha256": "ae75fdf987cb072102370e1d8408f6363d2ae9175335505e887878710c56c696",
+    "version_code": 241,
+    "version_name": "3.47",
+    "url": "https://github.com/ErickzDev/Test/releases/download/dravon-apk-v2.66.13/dravon-classico-v2.66.13-signed.apk",
+    "sha256": "eb845ec10fb2a151bf4aa1536a78e3cccb80c28e0baac6ee7e510bc660483358",
     "tamanho": 96352825,
-    "titulo": "Atualização v2.66.12 disponível",
-    "descricao": "Corrige o falso erro de integridade do gta3.img após os seis patches delta.",
+    "titulo": "Atualização v2.66.13 disponível",
+    "descricao": "Concilia os patches pelo estado final real dos arquivos e bloqueia reaplicação de deltas sobre dados divergentes.",
     "novidades": [
-      "Índice patch-aware final para os seis patches oficiais",
-      "Fallback offline quando o manifesto de patches não pode ser carregado",
-      "SHA-256 continua bloqueando alterações reais e corrupção",
-      "Patches já aplicados não voltam à fila em novas aberturas ou Retry"
+      "Validação SHA-256 do estado final consolidado dos patches, inclusive arquivos compartilhados",
+      "Patches de veículos, skins e texturas são aplicados automaticamente em data após uma instalação limpa",
+      "Rollback de gravações parciais quando uma operação de patch falha",
+      "Reparo oficial continua preservando SAMP/settings.ini"
     ]
   },
   "desativado": false,
