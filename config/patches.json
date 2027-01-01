@@ -1,0 +1,42 @@
+{
+  "formato": 1,
+  "base_versao": "2.66",
+  "versao_alvo": "2.66.3",
+  "patches": [
+    {
+      "id": "skin-293-ogloc",
+      "versao": "2.66.3",
+      "descricao": "Skin 293 (ogloc) com texturas ETC1 e correção de colisão 11 -> o11",
+      "url": "https://github.com/ErickzDev/Test/releases/download/dravon-patch-skin293/patch-skin-293-ogloc.zip",
+      "tamanho": 144068,
+      "sha256": "337be4823031b4b000360085b8e31068423ee2f1c4bd8693b43a86bb72d71737",
+      "operacoes": [
+        {
+          "tipo": "img_replace_append",
+          "arquivo": "texdb/gta3.img",
+          "entrada": "ogloc.dff",
+          "origem": "ogloc.dff",
+          "sha256_final": "e3cb686f473ad2b32b5782f556b34fe07f5566e7681303e28e2545cf69eb9bfa",
+          "tamanho_final": 791539712
+        },
+        {
+          "tipo": "texdb_append",
+          "dat": "texdb/txd/txd.etc.dat",
+          "toc": "texdb/txd/txd.etc.toc",
+          "tmb": "texdb/txd/txd.etc.tmb",
+          "txt": "texdb/txd/txd.txt",
+          "dat_offset_base": 573332662,
+          "toc_count_base": 8445,
+          "dat_append": "txd.etc.dat.append",
+          "tmb_append": "txd.etc.tmb.append",
+          "txt_append": "txd.txt.append",
+          "tamanhos_entradas": [2716, 42952, 43540, 10946],
+          "sha256_dat_final": "e985726d31509a15793e08b69a4a127a3fe9466b820201374f2dd67b97b46495",
+          "sha256_toc_final": "1e4ea62474fa13c85e80db3bfbea6780feb488906b8af3495c03f336db50c5b2",
+          "sha256_tmb_final": "961dbf69384027183b13b219235bf2d39c5d2b1a5b3f067d4e978094050ce1ef",
+          "sha256_txt_final": "70b8afc35d2cfc1d06e628dd050a226d70158235f824060de3dcab0cdf0fe827"
+        }
+      ]
+    }
+  ]
+}
