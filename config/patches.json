@@ -1,7 +1,7 @@
 {
   "formato": 1,
   "base_versao": "2.66",
-  "versao_alvo": "2.66.8",
+  "versao_alvo": "2.66.9",
   "patches": [
     {
       "id": "skin-293-ogloc",
@@ -429,6 +429,43 @@
           "sha256_toc_final": "aa595a80edeea1d21a865926d0bdc8ede685e5801747345693721346a3e13bc6",
           "sha256_tmb_final": "0831a5d97493b1ced56b4680f5f9f663ce8d0b5122463b00bf7e18ea0472aad0",
           "sha256_txt_final": "e6f37db041cd040e131f33f9a086f2622bed137ee67b705cbc793d258778ad0d"
+        }
+      ]
+    },
+    {
+      "id": "onibus-dravon-city-gta3",
+      "versao": "2.66.9",
+      "descricao": "PATCH DE TESTE — ônibus ID 431 (Dravon City Roleplay, azul escuro): DFF renomeia marcopolo_body para dravon_busbody e adiciona textura ETC1 ao banco GTA3.",
+      "url": "https://github.com/ErickzDev/Test/releases/download/dravon-patch-onibus-dravon-city-gta3/patch-onibus-dravon-city-gta3.zip",
+      "tamanho": 335623,
+      "sha256": "1daa466e4534942b72fc019cfd70cf678ab27e6fa5a87bf71ddb78dd3083e040",
+      "operacoes": [
+        {
+          "tipo": "img_replace_append",
+          "arquivo": "texdb/gta3.img",
+          "entrada": "bus.dff",
+          "origem": "bus.dff",
+          "sha256_final": "24d03dc2f70358eeb94a962e6cf826b883378c8925ca20ed234853da267456e7",
+          "tamanho_final": 801476608
+        },
+        {
+          "tipo": "texdb_append",
+          "dat": "texdb/gta3/gta3.etc.dat",
+          "toc": "texdb/gta3/gta3.etc.toc",
+          "tmb": "texdb/gta3/gta3.etc.tmb",
+          "txt": "texdb/gta3/gta3.txt",
+          "dat_offset_base": 285764638,
+          "toc_count_base": 13079,
+          "dat_append": "gta3.etc.dat.append",
+          "tmb_append": "gta3.etc.tmb.append",
+          "txt_append": "gta3.txt.append",
+          "tamanhos_entradas": [
+            462218
+          ],
+          "sha256_dat_final": "0478ef113b2d666f32011d34e850b1b27a442f75c4b6d87a8a99022c50191705",
+          "sha256_toc_final": "a98b137e9deca8ad81734e24f118a6a0fc539d0cfb063321e4af4a2ae5e8ba81",
+          "sha256_tmb_final": "2ae9fc826d16e28d0aa22dba6bde1bf16b90e024b49d3054b45d27d71d6aef99",
+          "sha256_txt_final": "777be5bf2802b4d517911400005d3ed5654ef30b997f89c52a9563a2909c6942"
         }
       ]
     }
