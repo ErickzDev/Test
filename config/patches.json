@@ -1,7 +1,7 @@
 {
   "formato": 1,
   "base_versao": "2.66",
-  "versao_alvo": "2.66.3",
+  "versao_alvo": "2.66.4",
   "patches": [
     {
       "id": "skin-293-ogloc",
@@ -30,11 +30,34 @@
           "dat_append": "txd.etc.dat.append",
           "tmb_append": "txd.etc.tmb.append",
           "txt_append": "txd.txt.append",
-          "tamanhos_entradas": [2716, 42952, 43540, 10946],
+          "tamanhos_entradas": [
+            2716,
+            42952,
+            43540,
+            10946
+          ],
           "sha256_dat_final": "e985726d31509a15793e08b69a4a127a3fe9466b820201374f2dd67b97b46495",
           "sha256_toc_final": "1e4ea62474fa13c85e80db3bfbea6780feb488906b8af3495c03f336db50c5b2",
           "sha256_tmb_final": "961dbf69384027183b13b219235bf2d39c5d2b1a5b3f067d4e978094050ce1ef",
           "sha256_txt_final": "70b8afc35d2cfc1d06e628dd050a226d70158235f824060de3dcab0cdf0fe827"
+        }
+      ]
+    },
+    {
+      "id": "veh-474-skyline-r34",
+      "versao": "2.66.4",
+      "descricao": "Veículo ID 474 (hermes.dff) substituído pelo Skyline R34 sem braços",
+      "url": "https://github.com/ErickzDev/Test/releases/download/dravon-patch-veh474-skyline-r34/patch-veh-474-skyline-r34.zip",
+      "tamanho": 2897640,
+      "sha256": "13f074bd120ad6749bfc4bcd92637cc3a877f69afd2f9fbadb3808aae4a2d4c4",
+      "operacoes": [
+        {
+          "tipo": "img_replace_append",
+          "arquivo": "texdb/gta3.img",
+          "entrada": "hermes.dff",
+          "origem": "hermes.dff",
+          "sha256_final": "957a3d353dbafd221355de29aa7bf9fe0b897e49dbbe56711454fca2f0da4f01",
+          "tamanho_final": 796504064
         }
       ]
     }
