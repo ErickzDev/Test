@@ -2,17 +2,18 @@
   "formato": 1,
   "jogo": "Dravon",
   "apk": {
-    "version_code": 238,
-    "version_name": "3.44",
-    "url": "https://github.com/ErickzDev/Test/releases/download/dravon-apk-v2.66.10/dravon-classico-v2.66.10-signed.apk",
-    "sha256": "412f1e02a549b377944a8362a4265af17a2f6ad39c848032e93ce9002670ecdd",
+    "version_code": 239,
+    "version_name": "3.45",
+    "url": "https://github.com/ErickzDev/Test/releases/download/dravon-apk-v2.66.11/dravon-classico-v2.66.11-signed.apk",
+    "sha256": "75026e5ff6368c312d6499e64dc7fab2a45b4636d62d5237b5b34122b793e360",
     "tamanho": 96188891,
-    "titulo": "Atualização v2.66.10 disponível",
-    "descricao": "Atualização de teste para sincronizar o índice de integridade e adicionar presença Discord.",
+    "titulo": "Atualização v2.66.11 disponível",
+    "descricao": "Correção da verificação de integridade de texdb/gta3.img após os patches delta.",
     "novidades": [
-      "Sincronização do índice de integridade após verificação dos hashes oficiais",
-      "Presença Discord DRAVON CITY (requer Discord instalado e conectado)",
-      "Patches delta, minimapa seguro, resolução 100%, VoIP e hotbar oculta preservados"
+      "Reconcilia automaticamente o índice de integridade antes de cada tentativa de entrar",
+      "Os seis patches delta aplicados não são baixados novamente; a segunda abertura foi testada",
+      "Mantém a verificação SHA-256 para bloquear arquivos realmente alterados",
+      "Preserva VoIP, minimapa seguro, resolução interna 100% e hotbar oculta"
     ]
   },
   "desativado": false,
