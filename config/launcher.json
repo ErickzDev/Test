@@ -2,18 +2,18 @@
   "formato": 1,
   "jogo": "Dravon",
   "apk": {
-    "version_code": 239,
-    "version_name": "3.45",
-    "url": "https://github.com/ErickzDev/Test/releases/download/dravon-apk-v2.66.11/dravon-classico-v2.66.11-signed.apk",
-    "sha256": "75026e5ff6368c312d6499e64dc7fab2a45b4636d62d5237b5b34122b793e360",
-    "tamanho": 96188891,
-    "titulo": "Atualização v2.66.11 disponível",
-    "descricao": "Correção da verificação de integridade de texdb/gta3.img após os patches delta.",
+    "version_code": 240,
+    "version_name": "3.46",
+    "url": "https://github.com/ErickzDev/Test/releases/download/dravon-apk-v2.66.12/dravon-classico-v2.66.12-signed.apk",
+    "sha256": "ae75fdf987cb072102370e1d8408f6363d2ae9175335505e887878710c56c696",
+    "tamanho": 96352825,
+    "titulo": "Atualização v2.66.12 disponível",
+    "descricao": "Corrige o falso erro de integridade do gta3.img após os seis patches delta.",
     "novidades": [
-      "Reconcilia automaticamente o índice de integridade antes de cada tentativa de entrar",
-      "Os seis patches delta aplicados não são baixados novamente; a segunda abertura foi testada",
-      "Mantém a verificação SHA-256 para bloquear arquivos realmente alterados",
-      "Preserva VoIP, minimapa seguro, resolução interna 100% e hotbar oculta"
+      "Índice patch-aware final para os seis patches oficiais",
+      "Fallback offline quando o manifesto de patches não pode ser carregado",
+      "SHA-256 continua bloqueando alterações reais e corrupção",
+      "Patches já aplicados não voltam à fila em novas aberturas ou Retry"
     ]
   },
   "desativado": false,
