@@ -84,6 +84,308 @@
           "sha256_final": "db9fdc2fb8d38a3061549a3e0f3417d62a2c27cf82711bece8b702ccc3bd8420"
         }
       ]
+    },
+    {
+      "id": "texturas-dravonrp",
+      "versao": "2.66.8",
+      "descricao": "Troca ANGRA BANK (caixa eletrônico, 24 DFFs) e ANGRA CITY (ponto de ônibus, 10 DFFs) por DRAVON RP",
+      "url": "https://github.com/ErickzDev/Test/releases/download/dravon-patch-texturas-dravonrp/patch-texturas-dravonrp.zip",
+      "tamanho": 1793385,
+      "sha256": "09a0046179d12a9aa6c238992305c634ddf3f916d9dc14e45670e7638f70c9e0",
+      "operacoes": [
+        {
+          "tipo": "img_replace_append",
+          "arquivo": "texdb/gta3.img",
+          "entrada": "briobld138.dff",
+          "origem": "gta3_briobld138.dff",
+          "sha256_final": "cbae773c68d336466c9da66904c86a85012b1ada366b41d587f31607913caf11",
+          "tamanho_final": 796567552
+        },
+        {
+          "tipo": "img_replace_append",
+          "arquivo": "texdb/gta3.img",
+          "entrada": "briobld142.dff",
+          "origem": "gta3_briobld142.dff",
+          "sha256_final": "ac77fbd94dfaed550c63d614577d1ab881810088a2d1247ae82b468282a9b057",
+          "tamanho_final": 796723200
+        },
+        {
+          "tipo": "img_replace_append",
+          "arquivo": "texdb/gta3.img",
+          "entrada": "briobld155.dff",
+          "origem": "gta3_briobld155.dff",
+          "sha256_final": "b16c3b1b37100ee600c58102315a35b435610b1aeab907d19bed36c730e14375",
+          "tamanho_final": 797171712
+        },
+        {
+          "tipo": "img_replace_append",
+          "arquivo": "texdb/gta3.img",
+          "entrada": "briobld185.dff",
+          "origem": "gta3_briobld185.dff",
+          "sha256_final": "c6f43c3cb57eedd97168f43742bab78ae818022ccb68d9b20be1f57addb3addb",
+          "tamanho_final": 797564928
+        },
+        {
+          "tipo": "img_replace_append",
+          "arquivo": "texdb/gta3.img",
+          "entrada": "briobld226.dff",
+          "origem": "gta3_briobld226.dff",
+          "sha256_final": "468eb2d2567e915f6576a0c051e21244de1e7efe5e77b3d4fb37d5b6383b9128",
+          "tamanho_final": 797921280
+        },
+        {
+          "tipo": "img_replace_append",
+          "arquivo": "texdb/gta3.img",
+          "entrada": "briobld236.dff",
+          "origem": "gta3_briobld236.dff",
+          "sha256_final": "c1e7f472c0d06bb1dce87ead256b45e475726817c9cc59885bef53c107b66f00",
+          "tamanho_final": 798140416
+        },
+        {
+          "tipo": "img_replace_append",
+          "arquivo": "texdb/gta3.img",
+          "entrada": "briobld253.dff",
+          "origem": "gta3_briobld253.dff",
+          "sha256_final": "8e2b011f1a0b7af249859c445099bb23f9933797d5f9ff8e06b0783034b25c7b",
+          "tamanho_final": 798509056
+        },
+        {
+          "tipo": "img_replace_append",
+          "arquivo": "texdb/gta3.img",
+          "entrada": "briobld274.dff",
+          "origem": "gta3_briobld274.dff",
+          "sha256_final": "f335137f2fcaeffe646440a9a90cc3cb6dd055ff4af497718f5f6242e3ff81ee",
+          "tamanho_final": 798875648
+        },
+        {
+          "tipo": "img_replace_append",
+          "arquivo": "texdb/gta3.img",
+          "entrada": "briobld39.dff",
+          "origem": "gta3_briobld39.dff",
+          "sha256_final": "51f0265646baf7a1a8db11ba20120d8dd5478803cfd881351940db53590b0350",
+          "tamanho_final": 799248384
+        },
+        {
+          "tipo": "img_replace_append",
+          "arquivo": "texdb/gta3.img",
+          "entrada": "briobld425.dff",
+          "origem": "gta3_briobld425.dff",
+          "sha256_final": "04e786371ad96ac8cc5a6309672741de46f8713b0f5ced3b8c319110cbb36ce9",
+          "tamanho_final": 799297536
+        },
+        {
+          "tipo": "img_replace_append",
+          "arquivo": "texdb/gta3.img",
+          "entrada": "briobld426.dff",
+          "origem": "gta3_briobld426.dff",
+          "sha256_final": "dc4f8be2b5f82ced88cebbe6568596ad85752a76645f4f28965a8f497a126b76",
+          "tamanho_final": 799346688
+        },
+        {
+          "tipo": "img_replace_append",
+          "arquivo": "texdb/gta3.img",
+          "entrada": "briobld431.dff",
+          "origem": "gta3_briobld431.dff",
+          "sha256_final": "2539d1067aca2c5947180de05b9623648eecbd8befbf3f6646f82c9de8dec6a7",
+          "tamanho_final": 799639552
+        },
+        {
+          "tipo": "img_replace_append",
+          "arquivo": "texdb/gta3.img",
+          "entrada": "briobld453.dff",
+          "origem": "gta3_briobld453.dff",
+          "sha256_final": "657e3b08867eedd52ae24f6d2ac5647602075408665071e6b7a4ae85149fbc36",
+          "tamanho_final": 799875072
+        },
+        {
+          "tipo": "img_replace_append",
+          "arquivo": "texdb/gta3.img",
+          "entrada": "briobld458.dff",
+          "origem": "gta3_briobld458.dff",
+          "sha256_final": "86dc8d4092d5e08dc56e3741515156e80e4076e6e031547a33eb5ee91c06308a",
+          "tamanho_final": 800139264
+        },
+        {
+          "tipo": "img_replace_append",
+          "arquivo": "texdb/gta3.img",
+          "entrada": "briobld92.dff",
+          "origem": "gta3_briobld92.dff",
+          "sha256_final": "6f237ddbf5504dc53828fa429f005c849db75482aeea5b2b2755f3723b550858",
+          "tamanho_final": 800612352
+        },
+        {
+          "tipo": "img_replace_append",
+          "arquivo": "texdb/gta3.img",
+          "entrada": "brioprop027.dff",
+          "origem": "gta3_brioprop027.dff",
+          "sha256_final": "e241899cc2d095a0b2fac5c511b080fc8654439a8a3ffbc89077a9a403a285fe",
+          "tamanho_final": 800653312
+        },
+        {
+          "tipo": "img_replace_append",
+          "arquivo": "texdb/gta3.img",
+          "entrada": "brioprop037.dff",
+          "origem": "gta3_brioprop037.dff",
+          "sha256_final": "71120862cbadec784317b7e234e8a0057d13d2429c8eb76f9fd3627b9134e58f",
+          "tamanho_final": 800733184
+        },
+        {
+          "tipo": "img_replace_append",
+          "arquivo": "texdb/gta3.img",
+          "entrada": "brioprop042.dff",
+          "origem": "gta3_brioprop042.dff",
+          "sha256_final": "aab0324a798e03c6c5cac740e4793f93548800ca534cc186ea968428f22c29f3",
+          "tamanho_final": 800765952
+        },
+        {
+          "tipo": "img_replace_append",
+          "arquivo": "texdb/gta3.img",
+          "entrada": "brioprop065.dff",
+          "origem": "gta3_brioprop065.dff",
+          "sha256_final": "b3e4356328f1ec9b3ea1759fdd7ec80be35bd2e0bd0e3c3dcec8acfe7459db18",
+          "tamanho_final": 800831488
+        },
+        {
+          "tipo": "img_replace_append",
+          "arquivo": "texdb/gta3.img",
+          "entrada": "brioprop071.dff",
+          "origem": "gta3_brioprop071.dff",
+          "sha256_final": "75b951a5957296e5d4fbabf2bd11c76bad21ff917ae100ac63204a1744a62cf2",
+          "tamanho_final": 801052672
+        },
+        {
+          "tipo": "img_replace_append",
+          "arquivo": "texdb/samp.img",
+          "entrada": "amc021781b88d57.dff",
+          "origem": "samp_amc021781b88d57.dff",
+          "sha256_final": "7e6200e1bcccb770a37d9ed605cda20c1e13968ed17be1f0db3239b6c0cad5ae",
+          "tamanho_final": 538554368
+        },
+        {
+          "tipo": "img_replace_append",
+          "arquivo": "texdb/samp.img",
+          "entrada": "amc0f99a60b02af.dff",
+          "origem": "samp_amc0f99a60b02af.dff",
+          "sha256_final": "a78bb6778a32e9fa075a32819638d5105b389101d9cf67c7772a9f6af4ec5bf1",
+          "tamanho_final": 538574848
+        },
+        {
+          "tipo": "img_replace_append",
+          "arquivo": "texdb/samp.img",
+          "entrada": "amc142ea92c97a4.dff",
+          "origem": "samp_amc142ea92c97a4.dff",
+          "sha256_final": "36b8ccf52020d6e5f24ff5af45211da53d4b2c48a10450d8efda1b5b2cc88c7f",
+          "tamanho_final": 538593280
+        },
+        {
+          "tipo": "img_replace_append",
+          "arquivo": "texdb/samp.img",
+          "entrada": "amc1b02aabf2ce9.dff",
+          "origem": "samp_amc1b02aabf2ce9.dff",
+          "sha256_final": "860e518745840ec341b5b9c946449f02807b5648c12bd6c957aaf7dfbe7414bf",
+          "tamanho_final": 538611712
+        },
+        {
+          "tipo": "img_replace_append",
+          "arquivo": "texdb/samp.img",
+          "entrada": "amc287b512094ae.dff",
+          "origem": "samp_amc287b512094ae.dff",
+          "sha256_final": "bcd01898746301d6b30209825726725e357372365c40c5bc82222b0695a10929",
+          "tamanho_final": 538632192
+        },
+        {
+          "tipo": "img_replace_append",
+          "arquivo": "texdb/samp.img",
+          "entrada": "amc3392e4407f2c.dff",
+          "origem": "samp_amc3392e4407f2c.dff",
+          "sha256_final": "14f6f7c736bb21964f26636b3f038f5ea4e260892b7b094fa0acfd29c79b8283",
+          "tamanho_final": 538636288
+        },
+        {
+          "tipo": "img_replace_append",
+          "arquivo": "texdb/samp.img",
+          "entrada": "amc37317decba49.dff",
+          "origem": "samp_amc37317decba49.dff",
+          "sha256_final": "fd37c9e9837c676f1de498cebe6ab8e520002a25009eda1b71053f3a4bc11706",
+          "tamanho_final": 538640384
+        },
+        {
+          "tipo": "img_replace_append",
+          "arquivo": "texdb/samp.img",
+          "entrada": "amc58ff4238b762.dff",
+          "origem": "samp_amc58ff4238b762.dff",
+          "sha256_final": "e33dd1d69448cbdb5c5bf60f73ad01674c134e17f19a6a750273e297d987f319",
+          "tamanho_final": 538644480
+        },
+        {
+          "tipo": "img_replace_append",
+          "arquivo": "texdb/samp.img",
+          "entrada": "amc5c636b0fbcf8.dff",
+          "origem": "samp_amc5c636b0fbcf8.dff",
+          "sha256_final": "476f793d6fcb04490513f58d670ef7d193c28c6734b82d09c6815f657e9207e3",
+          "tamanho_final": 538648576
+        },
+        {
+          "tipo": "img_replace_append",
+          "arquivo": "texdb/samp.img",
+          "entrada": "amc8b837ef2c3ff.dff",
+          "origem": "samp_amc8b837ef2c3ff.dff",
+          "sha256_final": "4cc6e5ba6ba2813d3353bbccf1ec0396dd4025868ee585ac8d1d11ae7ee806ee",
+          "tamanho_final": 538669056
+        },
+        {
+          "tipo": "img_replace_append",
+          "arquivo": "texdb/samp.img",
+          "entrada": "amc8f68dbcfce57.dff",
+          "origem": "samp_amc8f68dbcfce57.dff",
+          "sha256_final": "f9460a759e6eb7d967c75c5d79d818a0827bc8a9d38edd84da30f8595811d6c3",
+          "tamanho_final": 538689536
+        },
+        {
+          "tipo": "img_replace_append",
+          "arquivo": "texdb/samp.img",
+          "entrada": "amccb5ecce4f58a.dff",
+          "origem": "samp_amccb5ecce4f58a.dff",
+          "sha256_final": "40bbb03d46d3df2e8fda4cf0509ee3a7fd6c7450212505d3ddcd72d703bcb9d5",
+          "tamanho_final": 538710016
+        },
+        {
+          "tipo": "img_replace_append",
+          "arquivo": "texdb/samp.img",
+          "entrada": "lod852e841c6403.dff",
+          "origem": "samp_lod852e841c6403.dff",
+          "sha256_final": "4361692e4b9840b3dd4f7430a6960b7a44cd01068df060edeb287f12a164b44f",
+          "tamanho_final": 538728448
+        },
+        {
+          "tipo": "img_replace_append",
+          "arquivo": "texdb/samp.img",
+          "entrada": "lodf9f0a97cb946.dff",
+          "origem": "samp_lodf9f0a97cb946.dff",
+          "sha256_final": "4c785537eada428693c344100bc5c838a9e62e58e8e40f1b09addcfc7e674fb7",
+          "tamanho_final": 538746880
+        },
+        {
+          "tipo": "texdb_append",
+          "dat": "texdb/txd/txd.etc.dat",
+          "toc": "texdb/txd/txd.etc.toc",
+          "tmb": "texdb/txd/txd.etc.tmb",
+          "txt": "texdb/txd/txd.txt",
+          "dat_offset_base": 573432816,
+          "toc_count_base": 8449,
+          "dat_append": "txd.etc.dat.append",
+          "tmb_append": "txd.etc.tmb.append",
+          "txt_append": "txd.txt.append",
+          "tamanhos_entradas": [
+            9486,
+            157174
+          ],
+          "sha256_dat_final": "6c3260592b396b172107dadc68cc0da8c4a9397c4f82e807cb41c0d4923f61c8",
+          "sha256_toc_final": "136004acddc74944835082543cdb06890222c1546a6fcab04a843b4ea901905a",
+          "sha256_tmb_final": "ae92a9dc4c702303c7234d6e81a05a69843b52c97d5d13c0d6bfb008aca565e6",
+          "sha256_txt_final": "71d88dee529a87e5d96f9ea43a5d74720de71e44131f762ad506e67fe17a83f7"
+        }
+      ]
     }
   ]
 }
