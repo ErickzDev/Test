@@ -1,7 +1,7 @@
 {
   "formato": 1,
   "base_versao": "2.66",
-  "versao_alvo": "2.66.4",
+  "versao_alvo": "2.66.8",
   "patches": [
     {
       "id": "skin-293-ogloc",
@@ -58,6 +58,30 @@
           "origem": "hermes.dff",
           "sha256_final": "957a3d353dbafd221355de29aa7bf9fe0b897e49dbbe56711454fca2f0da4f01",
           "tamanho_final": 796504064
+        }
+      ]
+    },
+    {
+      "id": "graficos-colourfull",
+      "versao": "2.66.8",
+      "descricao": "Timecyc Cold V2 normalizado (184x52) de GrafikColourFullStylePC; colorcycle.dat original mantido",
+      "url": "https://github.com/ErickzDev/Test/releases/download/dravon-patch-graficos-colourfull/patch-graficos-colourfull.zip",
+      "tamanho": 2288,
+      "sha256": "ef1ccb9eca1c139b603b2228cd0adfc1794576c3788dcff837dc53dd5457d7ad",
+      "operacoes": [
+        {
+          "tipo": "file_upsert",
+          "arquivo": "data/timecyc.dat",
+          "origem": "timecyc.dat",
+          "tamanho_final": 41108,
+          "sha256_final": "db9fdc2fb8d38a3061549a3e0f3417d62a2c27cf82711bece8b702ccc3bd8420"
+        },
+        {
+          "tipo": "file_upsert",
+          "arquivo": "data/timecycp.dat",
+          "origem": "timecyc.dat",
+          "tamanho_final": 41108,
+          "sha256_final": "db9fdc2fb8d38a3061549a3e0f3417d62a2c27cf82711bece8b702ccc3bd8420"
         }
       ]
     }
