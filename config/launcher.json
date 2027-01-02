@@ -2,19 +2,17 @@
   "formato": 1,
   "jogo": "Dravon",
   "apk": {
-    "version_code": 242,
-    "version_name": "3.48",
-    "url": "https://github.com/ErickzDev/Test/releases/download/dravon-apk-v2.66.14/dravon-classico-v2.66.14-signed.apk",
-    "sha256": "090bc0f65d0f04f568c51538baaf2d1817a2584134112f67060aeb32132964d6",
+    "version_code": 243,
+    "version_name": "3.49",
+    "url": "https://github.com/ErickzDev/Test/releases/download/dravon-apk-v2.66.15/dravon-classico-v2.66.15-signed.apk",
+    "sha256": "eeca714e53da0c96a701a06a9e359e51957ff40a7fb36ba3bc43a4886e0a7810",
     "tamanho": 114705607,
-    "titulo": "Atualização v2.66.14 disponível",
-    "descricao": "Sincroniza a cadeia de patches automaticamente após a instalação dos arquivos base.",
+    "titulo": "Atualização v2.66.15 disponível",
+    "descricao": "Corrige a falha que interrompia a sincronização automática dos patches antes do download.",
     "novidades": [
-      "Os patches de skins, veículos e texturas iniciam automaticamente após a primeira instalação dos arquivos base.",
-      "Validação SHA-256 do estado final consolidado dos patches, inclusive arquivos compartilhados",
-      "Patches de veículos, skins e texturas são aplicados automaticamente em data após uma instalação limpa",
-      "Rollback de gravações parciais quando uma operação de patch falha",
-      "Reparo oficial continua preservando SAMP/settings.ini"
+      "Corrige as chamadas de SharedPreferences que causavam IncompatibleClassChangeError no Android.",
+      "Restaura a sincronização da cadeia pública de patches, incluindo skin 293 e veículo 474.",
+      "Mantém validação SHA-256, reparo oficial e downloads incrementais."
     ]
   },
   "desativado": false,
