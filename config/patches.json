@@ -468,6 +468,46 @@
           "sha256_txt_final": "777be5bf2802b4d517911400005d3ed5654ef30b997f89c52a9563a2909c6942"
         }
       ]
+    },
+    {
+      "id": "skin-292-cesar",
+      "versao": "2.66.15",
+      "descricao": "Skin 292 (CESAR) com rosto, moletom Dravon City, calça preta e mapa de pele/calçado; ETC1+mipmaps e referências de materiais corrigidas.",
+      "url": "https://github.com/ErickzDev/Test/releases/download/dravon-patch-skin292-cesar/patch-skin-292-cesar.zip",
+      "tamanho": 542190,
+      "sha256": "366c03a9f863f322d73dff16b2dccf9da128a4d1120f9b59def320c808acf074",
+      "operacoes": [
+        {
+          "tipo": "img_replace_append",
+          "arquivo": "texdb/gta3.img",
+          "entrada": "cesar.dff",
+          "origem": "cesar.dff",
+          "tamanho_final": 801914880,
+          "sha256_final": "e6ada60fc8fa0438c22c52d3f4a62b56931edc88a027ffa60ddfb2c1ee69a2ed"
+        },
+        {
+          "tipo": "texdb_append",
+          "dat": "texdb/txd/txd.etc.dat",
+          "toc": "texdb/txd/txd.etc.toc",
+          "tmb": "texdb/txd/txd.etc.tmb",
+          "txt": "texdb/txd/txd.txt",
+          "dat_offset_base": 573686886,
+          "toc_count_base": 8452,
+          "dat_append": "txd.etc.dat.append",
+          "tmb_append": "txd.etc.tmb.append",
+          "txt_append": "txd.txt.append",
+          "tamanhos_entradas": [
+            41242,
+            649634,
+            236,
+            37208
+          ],
+          "sha256_dat_final": "35eb52662d8da52a5b320bb87488af69c31b9893f28c8c67e7edde154c9662cf",
+          "sha256_toc_final": "6b3a80f5cfa5f148cb833b807954ddff44aec10783b2cef657d08d5703aec0ff",
+          "sha256_tmb_final": "c6007c5bb1c8991d763233aacc9dbeb8a4be59ec6eb1ceaa74955356819212eb",
+          "sha256_txt_final": "30c6bd31f38ed17457aa1b665fa34863c775e2999c5c38beb45aaface77c04e6"
+        }
+      ]
     }
   ]
 }
