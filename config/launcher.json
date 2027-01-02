@@ -2,17 +2,17 @@
   "formato": 1,
   "jogo": "Dravon",
   "apk": {
-    "version_code": 243,
-    "version_name": "3.49",
-    "url": "https://github.com/ErickzDev/Test/releases/download/dravon-apk-v2.66.15/dravon-classico-v2.66.15-signed.apk",
-    "sha256": "eeca714e53da0c96a701a06a9e359e51957ff40a7fb36ba3bc43a4886e0a7810",
+    "version_code": 244,
+    "version_name": "3.50",
+    "url": "https://github.com/ErickzDev/Test/releases/download/dravon-apk-v2.66.16/dravon-classico-v2.66.16-signed.apk",
+    "sha256": "c08f6b45fe4ae8703bdab1e73cd3dfaa50fe00555678f8c272ab532d497ecd27",
     "tamanho": 114705607,
-    "titulo": "Atualização v2.66.15 disponível",
-    "descricao": "Corrige a falha que interrompia a sincronização automática dos patches antes do download.",
+    "titulo": "Atualização v2.66.16 disponível",
+    "descricao": "Verifica e sincroniza os patches pendentes antes de abrir o jogo.",
     "novidades": [
-      "Corrige as chamadas de SharedPreferences que causavam IncompatibleClassChangeError no Android.",
-      "Restaura a sincronização da cadeia pública de patches, incluindo skin 293 e veículo 474.",
-      "Mantém validação SHA-256, reparo oficial e downloads incrementais."
+      "Mostra “Verificando Arquivos” antes da tela principal.",
+      "Sincroniza os patches pendentes, incluindo skins 292 e 293 e o veículo 474.",
+      "Aplica a cadeia de patches uma vez e evita baixar novamente quando os arquivos já estão validados."
     ]
   },
   "desativado": false,
